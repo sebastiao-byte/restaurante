@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor & Mesa | Cardápio</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho"><div class="container cabecalho-conteudo">
+        <a class="marca" href="index.html"><span class="marca-icone">S</span><span>Sabor <strong>& Mesa</strong></span></a>
+        <nav class="menu" aria-label="Menu principal"><a href="index.html">Início</a><a class="ativo" href="listagem.html">Cardápio</a><a href="cadastro.html">Cadastrar prato</a></nav>
+    </div></header>
+    <main class="container pagina">
+        <div class="titulo-pagina"><div><span class="etiqueta">GERENCIAMENTO</span><h1>Cardápio</h1><p>Consulte, edite ou remova os pratos cadastrados.</p></div><a class="botao botao-principal" href="cadastro.html">+ Novo prato</a></div>
+        <p class="mensagem" id="mensagem-listagem" role="status" aria-live="polite"></p>
+        <section class="painel-tabela">
+            <div class="painel-cabecalho"><div><h2>Pratos cadastrados</h2><p>Dados atualizados pela API</p></div><span class="contador" id="contador-pratos">Carregando...</span></div>
+            <div class="tabela-responsiva"><table>
+                <thead><tr><th>Prato</th><th>Categoria</th><th>Preço</th><th>Preparo</th><th>Status</th><th>Ações</th></tr></thead>
+                <tbody id="tabela-pratos"><tr><td colspan="6" class="estado-vazio">Carregando pratos...</td></tr></tbody>
+            </table></div>
+        </section>
+    </main>
+    <footer class="rodape"><div class="container rodape-conteudo"><a class="marca marca-rodape" href="index.html"><span class="marca-icone">S</span><span>Sabor <strong>& Mesa</strong></span></a><p>Projeto acadêmico · Sistema Web de Restaurante</p><span>© 2026 Sabor & Mesa</span></div></footer>
+</body>
+</html>

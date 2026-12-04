@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor & Mesa | Cadastrar prato</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho"><div class="container cabecalho-conteudo">
+        <a class="marca" href="index.html"><span class="marca-icone">S</span><span>Sabor <strong>& Mesa</strong></span></a>
+        <nav class="menu" aria-label="Menu principal"><a href="index.html">Início</a><a href="listagem.html">Cardápio</a><a class="ativo" href="cadastro.html">Cadastrar prato</a></nav>
+    </div></header>
+    <main class="container pagina pagina-formulario">
+        <div class="titulo-pagina"><div><span class="etiqueta">NOVO ITEM</span><h1>Cadastrar prato</h1><p>Preencha os dados para adicionar um prato ao cardápio.</p></div><a class="link-voltar" href="listagem.html">← Voltar ao cardápio</a></div>
+        <p class="mensagem" id="mensagem-cadastro" role="status" aria-live="polite"></p>
+        <form class="formulario" id="form-cadastro">
+            <div class="formulario-titulo"><h2>Informações do prato</h2><p>Os campos marcados com * são obrigatórios.</p></div>
+            <div class="grade-formulario">
+                <div class="campo campo-largo"><label for="nome">Nome do prato *</label><input type="text" id="nome" name="nome" maxlength="100" required placeholder="Ex.: Risoto de cogumelos"></div>
+                <div class="campo campo-largo"><label for="descricao">Descrição</label><textarea id="descricao" name="descricao" maxlength="255" rows="3" placeholder="Descreva os ingredientes ou acompanhamentos"></textarea></div>
+                <div class="campo"><label for="preco">Preço (R$) *</label><input type="number" id="preco" name="preco" min="0.01" step="0.01" required placeholder="35,90"></div>
+                <div class="campo"><label for="id_categoria">Categoria *</label><select id="id_categoria" name="id_categoria" required><option value="">Carregando categorias...</option></select></div>
+                <div class="campo"><label for="tempo_preparo">Tempo de preparo (minutos)</label><input type="number" id="tempo_preparo" name="tempo_preparo" min="0" placeholder="25"></div>
+                <div class="campo"><label for="imagem">Caminho da imagem</label><input type="text" id="imagem" name="imagem" maxlength="255" placeholder="imagens/prato.jpg"></div>
+                <div class="campo campo-opcoes"><label class="opcao"><input type="checkbox" id="destaque" name="destaque"> Marcar como destaque</label><label class="opcao"><input type="checkbox" id="disponivel" name="disponivel" checked> Disponível no cardápio</label></div>
+            </div>
+            <div class="acoes-formulario"><a class="botao botao-secundario" href="listagem.html">Cancelar</a><button class="botao botao-principal" type="submit">Salvar prato</button></div>
+        </form>
+    </main>
+    <footer class="rodape"><div class="container rodape-conteudo"><a class="marca marca-rodape" href="index.html"><span class="marca-icone">S</span><span>Sabor <strong>& Mesa</strong></span></a><p>Projeto acadêmico · Sistema Web de Restaurante</p><span>© 2026 Sabor & Mesa</span></div></footer>
+</body>
+</html>

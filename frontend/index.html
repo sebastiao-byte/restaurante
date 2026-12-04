@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor & Mesa | Início</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <a class="marca" href="index.html"><span class="marca-icone">S</span><span>Sabor <strong>& Mesa</strong></span></a>
+            <nav class="menu" aria-label="Menu principal">
+                <a class="ativo" href="index.html">Início</a>
+                <a href="listagem.html">Cardápio</a>
+                <a href="cadastro.html">Cadastrar prato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-conteudo">
+                <div class="hero-texto">
+                    <span class="etiqueta">SISTEMA DE GERENCIAMENTO</span>
+                    <h1>Um bom prato começa com bons ingredientes.</h1>
+                    <p>Consulte o cardápio, organize as categorias e mantenha os pratos do restaurante sempre atualizados.</p>
+                    <div class="hero-acoes">
+                        <a class="botao botao-principal" href="listagem.html">Ver cardápio <span aria-hidden="true">→</span></a>
+                        <a class="botao botao-claro" href="cadastro.html">Adicionar prato</a>
+                    </div>
+                </div>
+                <div class="hero-imagem" role="img" aria-label="Mesa posta com pratos variados">
+                    <div class="hero-selo"><strong>Feito com cuidado</strong><span>Cardápio organizado, experiência melhor.</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container secao-inicio">
+            <div class="titulo-secao">
+                <div><span class="etiqueta">PAINEL DO RESTAURANTE</span><h2>Gerencie seu cardápio</h2></div>
+                <p>As informações são carregadas diretamente da API do sistema.</p>
+            </div>
+            <div class="cartoes-resumo">
+                <article class="cartao-resumo"><span class="resumo-icone">☷</span><div><span class="resumo-numero" id="total-pratos">—</span><span class="resumo-legenda">Pratos cadastrados</span></div></article>
+                <article class="cartao-resumo"><span class="resumo-icone">◇</span><div><span class="resumo-numero" id="total-categorias">—</span><span class="resumo-legenda">Categorias disponíveis</span></div></article>
+                <article class="cartao-resumo cartao-destaque"><span class="resumo-icone">✦</span><div><span class="resumo-numero">Tudo em um só lugar</span><span class="resumo-legenda">Cadastro e consulta simplificados</span></div></article>
+            </div>
+            <p class="mensagem" id="mensagem-inicio" role="status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo"><a class="marca marca-rodape" href="index.html"><span class="marca-icone">S</span><span>Sabor <strong>& Mesa</strong></span></a><p>Projeto acadêmico · Sistema Web de Restaurante</p><span>© 2026 Sabor & Mesa</span></div>
+    </footer>
+</body>
+</html>

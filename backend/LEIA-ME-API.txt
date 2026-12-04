@@ -1,0 +1,58 @@
+API REST - RESTAURANTE
+
+ARQUIVOS
+- conexao.php: conexão centralizada com o MySQL usando PDO.
+- dao/CategoriaDAO.php: operações da tabela categorias.
+- dao/PratoDAO.php: operações da tabela pratos.
+- config_token.php: token de acesso da API.
+- api/pratos.php: API REST da tabela principal pratos.
+
+INSTALAÇÃO
+1. Coloque a pasta backend dentro de C:\xampp\htdocs\restaurante\
+2. Importe banco_restaurante_completo.sql no phpMyAdmin.
+3. Confira usuário e senha do MySQL em conexao.php.
+4. Altere API_TOKEN em config_token.php para um token de sua preferência.
+5. Inicie Apache e MySQL no XAMPP.
+
+ENDEREÇO
+http://localhost/restaurante/backend/api/pratos.php
+
+AUTENTICAÇÃO
+Todas as requisições precisam enviar o cabeçalho:
+Authorization: Bearer restaurante123
+
+Troque restaurante123 se alterar o token em config_token.php.
+
+OPERAÇÕES
+GET    /backend/api/pratos.php          Lista todos os pratos.
+GET    /backend/api/pratos.php?id=1     Busca um prato pelo ID.
+POST   /backend/api/pratos.php          Cadastra um prato (JSON no corpo).
+PUT    /backend/api/pratos.php?id=1     Atualiza um prato (JSON no corpo).
+DELETE /backend/api/pratos.php?id=1     Exclui um prato.
+
+EXEMPLO DE JSON PARA POST E PUT
+{
+  "nome": "Pizza de calabresa",
+  "descricao": "Pizza média com queijo e calabresa",
+  "preco": 45.90,
+  "imagem": "imagens/pizza.jpg",
+  "tempo_preparo": 30,
+  "destaque": 1,
+  "disponivel": 1,
+  "id_categoria": 2
+}
+
+CÓDIGOS HTTP
+200: consulta, atualização ou exclusão realizada.
+201: cadastro realizado.
+400: JSON ou dados inválidos/campos obrigatórios ausentes.
+401: token ausente ou inválido.
+404: prato não encontrado.
+405: método HTTP não permitido.
+
+SEGURANÇA E SQL
+Os comandos que recebem dados utilizam prepare(), execute() e parâmetros ? nos DAOs.
+Não são concatenados valores enviados pelo usuário diretamente nas instruções SQL.
+
+OBSERVAÇÃO
+O endpoint foi escrito para a estrutura de banco e os DAOs definidos anteriormente.
